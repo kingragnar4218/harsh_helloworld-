@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+view_harsh_helloworld,view_harsh_helloworld,model_harsh_helloworld,group_harsh_helloworld_viewer,1,0,0,0
+edit_harsh_helloworld,edit_harsh_helloworld,model_harsh_helloworld,group_harsh_helloworld_editor,1,1,1,1
